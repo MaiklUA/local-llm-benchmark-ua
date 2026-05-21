@@ -1,0 +1,34 @@
+{
+  "label_to_model": {
+    "C": "qwen3:1.7b",
+    "B": "gemma3:1b",
+    "D": "gemma3:4b",
+    "A": "qwen2.5:3b"
+  },
+  "ranking": [
+    [
+      "qwen3:1.7b",
+      0.809
+    ],
+    [
+      "gemma3:1b",
+      0.787
+    ],
+    [
+      "gemma3:4b",
+      0.769
+    ],
+    [
+      "qwen2.5:3b",
+      0.768
+    ],
+    [
+      "phi4-mini",
+      0.743
+    ],
+    [
+      "llama3.2:latest",
+      0.717
+    ]
+  ]
+}

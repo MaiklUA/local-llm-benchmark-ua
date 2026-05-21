@@ -1,0 +1,44 @@
+[
+  {
+    "model": "phi4-mini",
+    "news_id": 1269,
+    "niche": "ai_tech",
+    "tenant_id": 6,
+    "judge_model": "llama3.2:latest",
+    "error_gen": "ContentGenerationError: Помилка генерації тексту: Таймаут запиту до Ollama"
+  },
+  {
+    "model": "phi4-mini",
+    "news_id": 1430,
+    "niche": "ai_tech",
+    "tenant_id": 6,
+    "judge_model": "llama3.2:latest",
+    "gen_ms": 29071,
+    "text_chars": 540,
+    "passed": false,
+    "relevance": 0.2,
+    "duplicate": 0.0,
+    "quality_score": 0.2,
+    "reject_reason": "low_relevance",
+    "peak_ram_host_mb": 5420.5,
+    "ram_ollama_mb": 5246.9,
+    "ua_checks": {
+      "cyrillic_ratio": 0.55,
+      "cyrillic_words_ratio": 0.56,
+      "ua_letters_count": 3,
+      "stopword_density": 0.02,
+      "foreign_garbage_count": 0,
+      "vietnamese_hits": 0,
+      "cjk_hits": 0,
+      "latin_only_ratio": 0.3,
+      "sent_count": 4,
+      "sent_len_mean": 11,
+      "sent_len_std": 4.64,
+      "sent_sanity": true,
+      "punctuation_sanity": true,
+      "combined_ua_score": 0.787,
+      "empty": false
+    },
+    "text": "🚀 **5G роуминг Vodafone: Українські абоненти можуть насолоджуватися безперервним інтернетом 24/7, 15 міжнародних країн!**\n\nВідкриваючи можливості 5-ї покоління, Vodafone дозволяє користувачам швидко завантажувати файли, проводити відеочаті та переглядати трансляції без затримок. #Vodafone #5G #Internetcrazy\n\n(Джерело: https://itc.ua/news/vodafone-zapuskaet-5g-v-roumynge-spysok-15-stran-gde-ynternet-stal-letat/)\n\n📖 <a href=\"https://itc.ua/news/vodafone-zapuskaet-5g-v-roumynge-spysok-15-stran-gde-ynternet-stal-letat/\">Читати джерело</a>"
+  }
+]
