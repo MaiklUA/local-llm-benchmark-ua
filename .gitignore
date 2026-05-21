@@ -10,3 +10,9 @@ venv/
 .vscode/
 *.swp
 .DS_Store
+
+# Маркетингові пости (Reddit / HN / UA-комʼюніті) — публікуються
+# у відповідних спільнотах, у GitHub-repo не релевантні.
+# Зберігаються локально як чернетки для майбутньої комунікації.
+reports/publication-en.md
+reports/publication-ua.md

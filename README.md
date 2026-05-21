@@ -34,8 +34,8 @@
 
 - **Українська мова** — не англійська, фактично "low-resource" для багатьох LLM
 - **Real production task** — news posts для Telegram-каналу (не toy benchmarks)
-- **CPU-only, 8 GB RAM** — те що реально доступне soloу developers / стартапам без $$$ на GPU-сервер
-- **Manual blind review** + **AI cross-validation** замість тільки auto-metrics (які часто переоцінюють moder моделей)
+- **CPU-only, 8 GB RAM** — те що реально доступне solo-розробникам / стартапам без $$$ на GPU-сервер
+- **Manual blind review** + **AI cross-validation** замість тільки auto-metrics (які часто переоцінюють новіші моделі)
 
 ---
 
@@ -85,7 +85,7 @@ Top-4 моделі за combined score → **сліпий протокол**: м
 │   └── golden_news.json        # 10 фіксованих новин (UA, sport + tech mix)
 ├── results/                    # raw JSON results (Pass 1, kept for reproducibility)
 ├── reviews/                    # blind review parts + scoring + Claude cross-validation
-└── reports/                    # консолідовані звіти + публікації UA/EN
+└── reports/                    # консолідовані звіти (main + technical + discarded)
 ```
 
 ---
@@ -207,7 +207,7 @@ PR приємно бачити, особливо:
 
 ## Автор + контекст
 
-Made by **Misha Dubel** ([@misha-dubel](https://github.com/misha-dubel)) — частина dev-роботи над AI-бот для генерації українських новин у Telegram-каналах. Сам продукт — приватний; цей бенчмарк публічний бо методологія варта поширення.
+Made by **Misha (Maikl)** ([@MaiklUA](https://github.com/MaiklUA)) — частина dev-роботи над AI-бот для генерації українських новин у Telegram-каналах. Сам продукт — приватний; цей бенчмарк публічний бо методологія варта поширення.
 
 Якщо знадобиться `Pass 2` integration (через свій ContentWriter+QualityService pipeline) — пиши, поділюся принципами без розкриття code.
 

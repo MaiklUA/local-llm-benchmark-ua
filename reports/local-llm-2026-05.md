@@ -260,4 +260,4 @@ QualityService на `llama3.2:latest` як judge **систематично пе
 
 ---
 
-_Автор: AiNewsBot Team. Контакти / питання: misha.dubel@gmail.com._
+_Автор: AiNewsBot Team. Питання / discussion — через GitHub Issues._
